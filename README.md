@@ -105,4 +105,4 @@ The editor includes several performance optimizations:
 
 ## License
 
-MIT License
+New license grants for owner-controlled material are under **MITNC Strict (Zenith Source-Available No-Claude License, v1.0)**. See [LICENSE](LICENSE). This is source-available, not open source. Previously granted rights and third-party license terms remain unaffected.
